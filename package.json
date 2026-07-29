@@ -1,0 +1,10 @@
+{
+  "name": "sapphire-timer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Sapphire Timer",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  }
+}
